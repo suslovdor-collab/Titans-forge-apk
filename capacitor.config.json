@@ -1,0 +1,11 @@
+{
+  "appId": "com.suslovdor.titansforge",
+  "appName": "Кузница Титанов",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
