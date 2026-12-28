@@ -1,0 +1,17 @@
+{
+  "name": "Кузница Титанов: Осколки Хаоса",
+  "short_name": "Кузница",
+  "description": "Игра для отжиманий с картой, боссами и квестами",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1410",
+  "theme_color": "#ffb347",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
